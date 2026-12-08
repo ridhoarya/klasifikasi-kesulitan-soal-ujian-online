@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin</title>
+    <link rel="stylesheet" href="/assets/style.css?v=40">
+</head>
+<body class="login-page">
+
+<div class="login-wrapper">
+    <div class="login-left">
+        <img src="/assets/logo_baru.png?v=40" alt="Logo Sekolah" class="logo-top-left">
+
+        <div class="brand-badge">Portal Admin Sekolah</div>
+
+        <h1>PANEL ADMIN<br>UJIAN AKADEMIK</h1>
+
+        <div class="login-line"></div>
+
+        <p>
+            Selamat datang di panel admin, Silakan login menggunakan
+            <span class="highlight">Username Admin</span> dan
+            <span class="highlight">Password</span> untuk mengelola peserta,
+            soal, hasil ujian, dan pengaturan ujian
+        </p>
+    </div>
+
+    <div class="login-right">
+        <div class="login-card">
+            <div class="login-box">
+                <h2>Login Admin</h2>
+                <p>Masukkan akun admin untuk masuk ke dashboard</p>
+
+                <form action="/admin/proses_admin.php" method="POST">
+                    <div class="form-group">
+                        <label class="label">Username Admin</label>
+                        <input type="text" name="username" class="input" placeholder="Masukkan Username Admin" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="label">Password</label>
+                        <input type="password" name="password" class="input" placeholder="Masukkan Password" required>
+                    </div>
+
+                    <button type="submit" class="btn-login">Masuk Admin</button>
+                </form>
+
+                <div class="form-footer">
+                    Pastikan akun admin yang digunakan benar
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

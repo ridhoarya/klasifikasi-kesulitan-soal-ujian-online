@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Ujian Akademik</title>
+    <link rel="stylesheet" href="/assets/style.css?v=100">
+</head>
+<body class="login-page">
+
+<div class="login-wrapper">
+    <div class="login-left">
+
+        <div class="brand-badge">Portal Ujian Sekolah</div>
+
+        <h1>UJIAN AKADEMIK</h1>
+
+        <div class="login-line"></div>
+
+        <p>
+            Selamat datang di sistem ujian akademik sekolah. Silakan login
+            menggunakan <span class="highlight">ID Peserta</span> dan
+            <span class="highlight">Password</span> yang telah diberikan untuk
+            memulai ujian.
+        </p>
+    </div>
+
+    <div class="login-right">
+        <div class="login-card">
+            <div class="login-box">
+                <h2>Login Peserta Ujian</h2>
+                <p>Masukkan data login untuk masuk ke halaman ujian</p>
+
+                <form action="/siswa/proses_login.php" method="POST">
+                    <div class="form-group">
+                        <label class="label">ID Peserta</label>
+                        <input type="text" name="id_peserta" class="input" placeholder="Masukkan ID Peserta" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="label">Password</label>
+                        <input type="password" name="password" class="input" placeholder="Masukkan Password" required>
+                    </div>
+
+                    <button type="submit" class="btn-login">Masuk Ujian</button>
+                </form>
+
+                <div class="form-footer">
+                    Pastikan data login diisi dengan benar sebelum masuk ke sistem ujian.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+algoritma,accuracy,precision,recall,f1_score
+Random Forest,80.0,75.56,80.0,77.33

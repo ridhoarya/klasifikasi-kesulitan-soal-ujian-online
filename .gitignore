@@ -1,0 +1,16 @@
+# Konfigurasi lokal berisi kredensial
+/koneksi.php
+
+# Log dan file sementara
+*.log
+error_log
+
+# File upload pengguna/soal; jangan commit data yang diunggah
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+
+# Backup dan dump database
+*.sql
+*.sql.gz
+*.bak
+*.zip

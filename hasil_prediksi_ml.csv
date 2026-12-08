@@ -1,0 +1,16 @@
+soal_id,difficulty_index,label_asli,kategori_asli,prediksi_label,kategori_prediksi,status_prediksi
+1,1.0,2,Mudah,2,Mudah,Benar
+2,0.967,2,Mudah,2,Mudah,Benar
+3,0.5,1,Sedang,1,Sedang,Benar
+4,0.933,2,Mudah,2,Mudah,Benar
+5,0.933,2,Mudah,2,Mudah,Benar
+6,0.933,2,Mudah,2,Mudah,Benar
+7,0.867,2,Mudah,2,Mudah,Benar
+8,0.733,1,Sedang,1,Sedang,Benar
+9,0.833,2,Mudah,2,Mudah,Benar
+10,0.9,2,Mudah,2,Mudah,Benar
+11,0.833,2,Mudah,2,Mudah,Benar
+12,0.867,2,Mudah,2,Mudah,Benar
+13,0.367,0,Sulit,0,Sulit,Benar
+14,0.8,2,Mudah,2,Mudah,Benar
+15,0.833,2,Mudah,2,Mudah,Benar
